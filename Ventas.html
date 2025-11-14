@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Módulo de Ventas para NovaMarket">
+    <meta name="author" content="">
+    <link href="https://fonts.googleapis.com/css?family=Raleway:100,300,400,500,700,900" rel="stylesheet">
+
+    <title>Ventas</title>
+
+    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/font-awesome.css">
+    <link rel="stylesheet" href="assets/css/styles_ventas.css"> 
+</head>
+
+<body>
+
+<!-- ***** Preloader Start ***** -->
+    <div id="preloader">
+        <div class="jumper">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>  
+<!-- ***** Preloader End ***** -->
+<br><br>
+
+<!-- ***** Header Area Start ***** -->
+    <header class="header-area header-sticky">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <nav class="main-nav">
+                        <!-- ***** Logo Start ***** -->
+                        <a href="#" class="logo">
+                            <img src="assets/images/logo.png" alt=""/>
+                        </a>
+                        <!-- ***** Logo End ***** -->
+                        <!-- ***** Menu Start ***** -->
+                        <ul class="nav">
+                            <li><a href="Index.html">Inicio</a></li>
+                            <li><a href="Productos.html">Productos</a></li>
+                            <li><a href="Ventas.html">Ventas</a></li>
+                            <li><a href="Inventario.html">Inventario</a></li>
+                            <li><a href="Login.html">Iniciar Sesión</a></li>
+                            <li><a href="Login.html">Registrarse</a></li>
+                        </ul>
+                        <a class='menu-trigger'>
+                            <span>Menu</span>
+                        </a>
+                        <!-- ***** Menu End ***** -->
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ***** Header Area End ***** -->
+<br><br>
+
+    <section class="section ventas-module" id="ventas">
+        <div class="container"> 
+            <div class="row">
+                <div class="col-lg-7 col-md-12 products-panel">
+                    <div class="search-section">
+                        <h2 class="section-title">
+                            <img src="assets/images/bolsa-compras.PNG" alt="Icono de Bolsa de Compras" class="title-icon"> 
+                            Productos Disponibles
+                        </h2>
+                        
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                             <div class="input-group search-bar w-75 mr-2">
+                                <input type="text" id="product-search-input" class="form-control" placeholder="Buscar por nombre...">
+                                <div class="input-group-append">
+                                    <button class="btn main-button" type="button" onclick="filterProducts()">Buscar</button>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary" onclick="alert('Funcionalidad de Registro de Producto: ¡Se abriría el formulario de registro!')">
+                                Registrar Producto <i class="fa fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-list row" id="product-list">
+                        <div class="col-lg-4 col-md-6 col-sm-6 mb-4 product-item" data-name="Leche Entera">
+                            <div class="product-card" onclick="addProductToCart('Leche Entera 1L', 1.50)">
+                                <img src="assets/images/producto-leche.png" alt="Leche Entera" class="img-fluid">
+                                <h5 class="product-title">Leche Entera 1L</h5>
+                                <p class="product-price">$1.50</p>
+                                <button class="btn btn-add">Añadir</button>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-sm-6 mb-4 product-item" data-name="Pan Integral">
+                            <div class="product-card" onclick="addProductToCart('Pan Integral 500g', 2.25)">
+                                <img src="assets/images/producto-pan-integral.png" alt="Pan Integral" class="img-fluid">
+                                <h5 class="product-title">Pan Integral 500G</h5>
+                                <p class="product-price">$2.25</p>
+                                <button class="btn btn-add">Añadir</button>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-sm-6 mb-4 product-item" data-name="Manzanas">
+                            <div class="product-card" onclick="addProductToCart('Manzanas (kg)', 3.00)">
+                                <img src="assets/images/producto-manzana.png" alt="Manzanas" class="img-fluid">
+                                <h5 class="product-title">Manzanas (KG)</h5>
+                                <p class="product-price">$3.00</p>
+                                <button class="btn btn-add">Añadir</button>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-sm-6 mb-4 product-item" data-name="Cereal Choco">
+                            <div class="product-card" onclick="addProductToCart('Cereal Choco', 4.10)">
+                                <img src="assets/images/producto-cereal-chocolate.png" alt="Cereal" class="img-fluid">
+                                <h5 class="product-title">Cereal de chocolate 240G</h5>
+                                <p class="product-price">$4.10</p>
+                                <button class="btn btn-add">Añadir</button>
+                            </div>
+                        </div>
+                         <div class="col-lg-4 col-md-6 col-sm-6 mb-4 product-item" data-name="Yogurt Fresa">
+                            <div class="product-card" onclick="addProductToCart('Yogurt Fresa 1L', 2.50)">
+                                <img src="assets/images/producto-yogurt-fresa.png" alt="Yogurt" class="img-fluid">
+                                <h5 class="product-title">Yogurt Fresa 750ML</h5>
+                                <p class="product-price">$2.50</p>
+                                <button class="btn btn-add">Añadir</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 col-md-12 cart-panel">
+                    <h2 class="section-title">
+                        <img src="assets/images/carrito-compras.png" alt="Icono de Bolsa de Compras" class="title-icon"> 
+                        Cesta de la Compra 
+                    </h2>
+                    
+                    <div class="cart-items-container">
+                        <table class="table table-striped table-hover">
+                            <thead>
+                                <tr>
+                                    <th>Cant.</th>
+                                    <th>Producto</th>
+                                    <th>Precio</th>
+                                    <th>Total</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody id="cart-body">
+                                <tr data-id="1">
+                                    <td><input type="number" class="form-control form-control-sm item-qty" value="1" min="1" oninput="updateCart(1, this.value)"></td>
+                                    <td>Leche Entera 1L</td>
+                                    <td>$1.50</td>
+                                    <td class="item-total">$1.50</td>
+                                    <td><button class="btn btn-sm btn-remove" onclick="removeItem(1)"><img src="assets/images/eliminar.png" class="delete"></button></td>
+                                </tr>
+                                <tr data-id="2">
+                                    <td><input type="number" class="form-control form-control-sm item-qty" value="2" min="1" oninput="updateCart(2, this.value)"></td>
+                                    <td>Pan Integral 500g</td>
+                                    <td>$2.25</td>
+                                    <td class="item-total">$4.50</td>
+                                    <td><button class="btn btn-sm btn-remove" onclick="removeItem(2)"><img src="assets/images/eliminar.png" class="delete"></button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="cart-summary">
+                        <div class="d-flex justify-content-between summary-line">
+                            <span>Subtotal:</span>
+                            <span id="subtotal-amount" class="summary-value">$6.00</span>
+                        </div>
+                        <div class="d-flex justify-content-between summary-line">
+                            <span>Impuesto (IVA 16%):</span>
+                            <span id="tax-amount" class="summary-value">$0.96</span>
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-between summary-line font-weight-bold">
+                            <span>TOTAL A PAGAR (USD):</span>
+                            <span id="total-amount" class="summary-value text-primary">$6.96</span>
+                        </div>
+                         <div class="d-flex justify-content-between total-line">
+                            <h3>TOTAL A PAGAR (BS):</h3>
+                            <h3 id="total-bs-amount">Bs. 253.94</h3>
+                        </div>
+                    </div>
+
+                    <div class="payment-actions">
+                        <button class="btn main-button btn-pay" data-toggle="modal" data-target="#paymentModal">
+                            Métodos de Pago <img src="assets/images/tarjeta.png" class="icon img1">
+                        </button>
+                        <button class="btn btn-invoice" onclick="generateInvoice()">
+                            Generar Factura <img src="assets/images/factura.png" class="icon img2">
+                        </button>
+                        <button class="btn btn-finish" onclick="finishOrder()">
+                            Terminar Pedido <img src="assets/images/check.png" class="icon img3">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <div class="modal fade" id="paymentModal" tabindex="-1" role="dialog" aria-labelledby="paymentModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="paymentModalLabel">Seleccionar Método de Pago</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body text-center">
+                    <h4 class="mb-2">Monto Total: <span id="modal-total" class="text-success">$6.96</span></h4>
+                    <p class="mb-4">Equivalente a: <span id="modal-total-bs" class="text-secondary">Bs. 253.94 (Tasa BCV: 36.5)</span></p>
+                    
+                    <div class="row">
+                        <div class="col-md-4 mb-3">
+                            <button class="btn payment-option-btn" onclick="openEfectivoModal(event)">
+                                <i class="fa fa-money"></i> Efectivo
+                            </button>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <button class="btn payment-option-btn" onclick="openTarjetaModal(event)">
+                                <i class="fa fa-credit-card"></i> Tarjeta
+                            </button>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <button class="btn payment-option-btn" onclick="openPagoMovilModal(event)">
+                                <i class="fa fa-mobile"></i> Pago Móvil
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="payment-specific-fields" class="mt-4">
+                        </div>
+
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Cerrar</button>
+                    <button type="button" class="btn btn-success" id="confirmPaymentBtn" onclick="confirmPayment()">Confirmar Pago</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="efectivo-fields-template" style="display:none;">
+        <div class="form-group">
+            <label for="currencySelect">Moneda de Pago:</label>
+            <select id="currencySelect" class="form-control" onchange="toggleCashInput()">
+                <option value="USD">Dólares ($)</option>
+                <option value="BS">Bolívares (Bs)</option>
+            </select>
+        </div>
+        <div class="input-group mt-4">
+            <div class="input-group-prepend">
+                <span class="input-group-text" id="cashCurrencySymbol">$</span>
+            </div>
+            <input type="number" id="cashReceived" class="form-control" placeholder="Monto Recibido" oninput="calculateChange()">
+        </div>
+        <div class="alert alert-info mt-3" id="changeAlert" style="display:none;">
+            Cambio: <span id="changeAmount"></span>
+        </div>
+    </div>
+
+    <div id="tarjeta-fields-template" style="display:none;">
+        <h5 class="text-left mb-3">Datos de la Tarjeta Bancaria</h5>
+        <div class="form-group">
+            <input type="text" class="form-control" placeholder="Número de Tarjeta">
+        </div>
+        <div class="form-row">
+            <div class="col">
+                <input type="text" class="form-control" placeholder="MM/AA">
+            </div>
+            <div class="col">
+                <input type="text" class="form-control" placeholder="CVC">
+            </div>
+        </div>
+        <small class="form-text text-muted">La transacción será debitada del banco del usuario.</small>
+    </div>
+
+    <div id="pagomovil-fields-template" style="display:none;">
+        <h5 class="text-left mb-3">Datos de Pago Móvil</h5>
+        <div class="form-group">
+            <input type="text" class="form-control" placeholder="Referencia Bancaria">
+        </div>
+        <div class="form-row">
+            <div class="col">
+                <input type="text" class="form-control" placeholder="Cédula/RIF del Usuario">
+            </div>
+            <div class="col">
+                <input type="text" class="form-control" placeholder="Teléfono">
+            </div>
+        </div>
+        <div class="form-row mt-3">
+             <div class="col">
+                <input type="text" class="form-control" placeholder="Banco Emisor">
+            </div>
+            <div class="col">
+                <input type="text" class="form-control" placeholder="Monto Transferido (Bs)">
+            </div>
+        </div>
+    </div>
+
+    <!-- ***** Footer Start ***** -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12">
+                    <ul class="social">
+                        <li><a href="#"><i class="fa fa-facebook"></i></a></li>
+                        <li><a href="#"><i class="fa fa-twitter"></i></a></li>
+                        <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
+                        <li><a href="#"><i class="fa fa-rss"></i></a></li>
+                        <li><a href="#"><i class="fa fa-dribbble"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <p class="copyright">Copyright &copy; 2025 NovaMarket - Todos los derechos reservados</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="assets/js/jquery-2.1.0.min.js"></script>
+
+    <!-- Bootstrap -->
+    <script src="assets/js/popper.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+
+    <!-- Plugins -->
+    <script src="assets/js/scrollreveal.min.js"></script>
+    <script src="assets/js/waypoints.min.js"></script>
+    <script src="assets/js/jquery.counterup.min.js"></script>
+    <script src="assets/js/imgfix.min.js"></script> 
+    
+    <!-- Global Init -->
+    <script src="assets/js/custom.js"></script>
+    <script src="assets/js/script.js"></script>
+
+</body>
+</html>
